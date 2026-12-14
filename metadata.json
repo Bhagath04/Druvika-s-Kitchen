@@ -1,0 +1,8 @@
+{
+  "name": "Druvika's Kitchen",
+  "description": "Artisanal homemade Indian pickles — 100% sun-cured, preservative-free small-batch recipes crafted with cold-pressed oils and hand-pounded masalas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
